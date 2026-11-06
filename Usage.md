@@ -8,18 +8,6 @@ BeatWave Studios is designed for musicians, producers, and music enthusiasts. Th
 
 This guide introduces the platform's primary features and outlines responsible participation within the BeatWave Studios community.
 
-## 📑 Table of Contents
-
-- [Artist Profiles](#artist-profiles)
-- [Audio Previews](#audio-previews)
-- [Collaboration](#collaboration)
-- [Community Feedback](#community-feedback)
-- [Genre Discovery](#genre-discovery)
-- [Music Production Tutorials](#music-production-tutorials)
-- [Playlists](#playlists)
-- [Uploading Original Tracks](#uploading-original-tracks)
-- [Community Guidelines](#community-guidelines)
-
 ## Artist Profiles 🎶🎶🎶
 
 Artist profiles allow musicians to introduce themselves, showcase their musical identity, and connect with the BeatWave Studios community.
