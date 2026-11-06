@@ -4,12 +4,7 @@
 
 # 🎹 Contributing to BeatWave Studios
 
-
-## 🎧 Overview
-
-BeatWave Studios welcomes musicians, producers, developers, designers, and music enthusiasts who want to contribute ideas, improvements, and creative resources to the platform.
-
-Contributions help strengthen the platform's functionality, improve the user experience, expand music discovery opportunities, and support a collaborative environment where creativity and technology work together.
+🎧 Contributions help strengthen the platform's functionality, improve the user experience, expand music discovery opportunities, and support a collaborative environment where creativity and technology work together.
 
 Whether you are suggesting a feature, reporting a bug, improving documentation, or contributing code, every meaningful contribution helps BeatWave Studios evolve.
 
