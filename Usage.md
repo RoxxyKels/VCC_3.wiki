@@ -1,6 +1,6 @@
 # Usage
 
-🎵[Home](Home) · [Installation](Installation) · [Contributing](Contributing)
+🎵[Home](Home) · [Contributing](Contributing) ·[Installation](Installation) · [Usage](Usage)
 
 ## Overview 💜💜💜💜💜
 
@@ -48,6 +48,6 @@ Users can share constructive feedback and engage with other members respectfully
 
 ---
 
-[Previous: Installation](Installation) · [Next: Contributing](Contributing) · [Home](Home)
+[Previous: 🎵[Home](Home) · [Contributing](Contributing) ·[Installation](Installation) · [Usage](Usage)
 
 
