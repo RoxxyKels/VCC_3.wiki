@@ -73,6 +73,7 @@ The platform brings these features together so that musicians, producers, and li
 
 
 ---
-[Next:  [Contributing](Contributing)· Installation](Installation) · [Usage](Usage) 
+[Next:  [Contributing](Contributing) ·[Installation](Installation) · [Usage](Usage)
+
 
 
