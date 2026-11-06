@@ -4,7 +4,12 @@ Welcome to the BeatWave Studios project wiki.
 🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶
 BeatWave Studios is a digital platform for musicians, producers, and music enthusiasts. It helps artists upload original tracks, organize playlists, collaborate with other musicians, and share their creations with listeners.
 
-<img width="1672" height="941" alt="BeatWave Studios Neon Soundscape" src="https://github.com/user-attachments/assets/04e7920d-b2b4-47d4-a04e-98d4f2af93d3" />
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Platform Features](#platform-features)
+- [Documentation](#documentation)
+- [Project Goals](#project-goals)
 
 
 ## Project Overview
