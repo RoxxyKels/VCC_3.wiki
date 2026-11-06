@@ -4,7 +4,6 @@
 
 # 🎹 Contributing to BeatWave Studios
 
-[[Home](https://chatgpt.com/c/Home)](Home) | [[Contributing](https://chatgpt.com/c/Contributing)](Contributing) | [[Installation](https://chatgpt.com/c/Installation)](Installation) | [[Usage](https://chatgpt.com/c/Usage)](Usage)
 
 ## 🎧 Overview
 
@@ -14,15 +13,6 @@ Contributions help strengthen the platform's functionality, improve the user exp
 
 Whether you are suggesting a feature, reporting a bug, improving documentation, or contributing code, every meaningful contribution helps BeatWave Studios evolve.
 
-## 📑 Table of Contents
-
-- [[Ways to Contribute](https://chatgpt.com/c/6aed3310-bb28-83e9-bef4-4f66fd55fdc0#ways-to-contribute)](#ways-to-contribute)
-- [[Community Guidelines](https://chatgpt.com/c/6aed3310-bb28-83e9-bef4-4f66fd55fdc0#community-guidelines)](#community-guidelines)
-- [[Reporting Issues](https://chatgpt.com/c/6aed3310-bb28-83e9-bef4-4f66fd55fdc0#reporting-issues)](#reporting-issues)
-- [[Development Contributions](https://chatgpt.com/c/6aed3310-bb28-83e9-bef4-4f66fd55fdc0#development-contributions)](#development-contributions)
-- [[Pull Request Guidelines](https://chatgpt.com/c/6aed3310-bb28-83e9-bef4-4f66fd55fdc0#pull-request-guidelines)](#pull-request-guidelines)
-- [[Creative Content and Copyright](https://chatgpt.com/c/6aed3310-bb28-83e9-bef4-4f66fd55fdc0#creative-content-and-copyright)](#creative-content-and-copyright)
-- [[Credits and Acknowledgements](https://chatgpt.com/c/6aed3310-bb28-83e9-bef4-4f66fd55fdc0#credits-and-acknowledgements)](#credits-and-acknowledgements)
 
 ## 🌟 Ways to Contribute
 
