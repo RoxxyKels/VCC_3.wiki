@@ -7,16 +7,6 @@
 
 Whether you are suggesting a feature, reporting a bug, improving documentation, or contributing code, every meaningful contribution helps BeatWave Studios evolve.
 
-## 📑 Table of Contents
-
-- [Ways to Contribute](#ways-to-contribute)
-- [Community Guidelines](#community-guidelines)
-- [Reporting Issues](#reporting-issues)
-- [Development Contributions](#development-contributions)
-- [Pull Request Guidelines](#pull-request-guidelines)
-- [Creative Content and Copyright](#creative-content-and-copyright)
-- [Credits and Acknowledgements](#credits-and-acknowledgements)
-
 
 ## 🌟 Ways to Contribute
 
