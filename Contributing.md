@@ -1,6 +1,6 @@
 # Contributing
 
-🎵[Home](Home) · [Installation](Installation) · [Usage](Usage)
+🎵[Home](Home) · [Contributing](Contributing) ·[Installation](Installation) · [Usage](Usage)
 
 ## Overview
 
@@ -44,5 +44,5 @@ BeatWave Studios is a concept digital platform for musicians, producers, and mus
 
 ---
 
-[Previous: Usage](Usage) · [Home](Home) · [Installation](Installation)
+[Previous: 🎵[Home](Home) · [Contributing](Contributing) ·[Installation](Installation) · [Usage](Usage)
 
