@@ -1,5 +1,11 @@
 # BeatWave Studios Wiki 🎧
 
+> **Create • Stream • Inspire**
+
+[[Home](https://chatgpt.com/c/Home)](Home) | [[Contributing](https://chatgpt.com/c/Contributing)](Contributing) | [[Installation](https://chatgpt.com/c/Installation)](Installation) | [[Usage](https://chatgpt.com/c/Usage)](Usage)
+
+A music community where creative minds find their rhythm.
+
 Welcome to the BeatWave Studios project wiki.
 🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶🎧🎶
 BeatWave Studios is a digital platform for musicians, producers, and music enthusiasts. It helps artists upload original tracks, organize playlists, collaborate with other musicians, and share their creations with listeners.
