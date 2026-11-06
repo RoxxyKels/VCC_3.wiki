@@ -1,6 +1,6 @@
 # Installation
 
-🎵[Home](Home) · [Usage](Usage) · [Contributing](Contributing)
+🎵[Home](Home) · [Contributing](Contributing) ·[Installation](Installation) · [Usage](Usage)
 
 ## Overview 💜💜💜💜💜
 
@@ -42,6 +42,6 @@ Do not add credentials, API keys, or private configuration values to version con
 
 ---
 
-[Previous: Home](Home) · [Next: Usage](Usage) · [Contributing](Contributing)
+[Previous: 🎵[Home](Home) · [Contributing](Contributing) ·[Installation](Installation) · [Usage](Usage)
 
 
