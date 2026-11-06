@@ -42,12 +42,9 @@ For code contributions:
 
 BeatWave Studios is a concept digital platform for musicians, producers, and music enthusiasts. Project documentation is prepared for educational and development purposes.
 
-## Copyright
-
-All original project documentation and materials are © 2026 BeatWave Studios, unless otherwise stated. Music, images, and other third-party materials remain the property of their respective owners. Use or distribution requires appropriate permission.
 
 ---
 
 [Previous: Usage](Usage) · [Home](Home) · [Installation](Installation)
 
-© 2026 BeatWave Studios. All rights reserved.
+
