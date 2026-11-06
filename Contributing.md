@@ -1,8 +1,7 @@
-# Contributing
+# 🎹 Contributing to BeatWave Studios
 
 🎵[Home](Home) · [Contributing](Contributing) ·[Installation](Installation) · [Usage](Usage)
 
-# 🎹 Contributing to BeatWave Studios
 
 🎧 Contributions help strengthen the platform's functionality, improve the user experience, expand music discovery opportunities, and support a collaborative environment where creativity and technology work together.
 
