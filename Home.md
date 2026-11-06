@@ -2,7 +2,7 @@
 
 > **Create • Stream • Inspire**
 
-[[Home](https://chatgpt.com/c/Home)](Home) | [[Contributing](https://chatgpt.com/c/Contributing)](Contributing) | [[Installation](https://chatgpt.com/c/Installation)](Installation) | [[Usage](https://chatgpt.com/c/Usage)](Usage)
+🎵[Home](Home) · [Contributing](Contributing) ·[Installation](Installation) · [Usage](Usage)
 
 A music community where creative minds find their rhythm.
 
@@ -73,6 +73,6 @@ The platform brings these features together so that musicians, producers, and li
 
 
 ---
-[Next: Installation](Installation) · [Usage](Usage) · [Contributing](Contributing)
+[Next:  [Contributing](Contributing)· Installation](Installation) · [Usage](Usage) 
 
 
