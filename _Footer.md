@@ -1,1 +1,1 @@
-© 2026 BeatWave Studios. All rights reserved.
+© 2026 BeatWave Studios, unless otherwise stated. Music, images, and other third-party materials remain the property of their respective owners. Use or distribution requires appropriate permission.
