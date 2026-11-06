@@ -64,6 +64,8 @@ Music production tutorials: learn about music production.
 ## Aim
 
 The platform brings these features together so that musicians, producers, and listeners can connect with one another through music.
+
+
 ---
 [Next: Installation](Installation) · [Usage](Usage) · [Contributing](Contributing)
 
