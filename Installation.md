@@ -10,6 +10,14 @@ This page describes how to prepare and access the BeatWave Studios project.
 
 <img width="355" height="354" alt="Neon BeatWave Installation Journey" src="https://github.com/user-attachments/assets/36816f7c-5808-4a08-b2a7-27dcd7aa1fcc" />
 
+## 📑 Table of Contents
+
+- [Requirements](#requirements)
+- [Setup](#setup)
+- [Configuration](#configuration)
+- [Troubleshooting](#troubleshooting)
+- [Verification](#verification)
+
 
 ## Requirements 🛠️ 
 
