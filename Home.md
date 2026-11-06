@@ -44,18 +44,18 @@ Music enthusiasts: preview audio, discover music by genre, and give feedback to 
 - Support learning through music production tutorials.
 - Build a welcoming community for creative feedback.
 
-Creating and sharing
+## Creating and sharing
 
 Artist profiles: present an artist and their work.
 Original track uploads: share original tracks with listeners.
 Playlists: organize music into playlists.
 
-Connecting
+## Connecting
 
 Collaboration: work with other musicians.
 Community feedback: give and receive feedback from the community.
 
-Discovering and learning
+## Discovering and learning
 
 Audio previews: sample a track before exploring further.
 Genre discovery: find music by genre.
