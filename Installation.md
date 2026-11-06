@@ -8,6 +8,9 @@ This page describes how to prepare and access the BeatWave Studios project.
 
 > **Note:** The client brief does not specify a technical stack, dependencies, or deployment environment. The steps below are a general project setup guide and should be updated when the implementation details are confirmed.
 
+<img width="355" height="354" alt="Neon BeatWave Installation Journey" src="https://github.com/user-attachments/assets/36816f7c-5808-4a08-b2a7-27dcd7aa1fcc" />
+
+
 ## Requirements
 
 Before working on the project, make sure you have:
