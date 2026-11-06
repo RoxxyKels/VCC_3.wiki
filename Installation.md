@@ -41,4 +41,4 @@ Do not add credentials, API keys, or private configuration values to version con
 
 [Previous: Home](Home) · [Next: Usage](Usage) · [Contributing](Contributing)
 
-© 2026 BeatWave Studios. All rights reserved.
+

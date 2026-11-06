@@ -42,9 +42,7 @@ For code contributions:
 
 BeatWave Studios is a concept digital platform for musicians, producers, and music enthusiasts. Project documentation is prepared for educational and development purposes.
 
-
 ---
 
 [Previous: Usage](Usage) · [Home](Home) · [Installation](Installation)
-
 

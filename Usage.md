@@ -50,4 +50,4 @@ Users can share constructive feedback and engage with other members respectfully
 
 [Previous: Installation](Installation) · [Next: Contributing](Contributing) · [Home](Home)
 
-© 2026 BeatWave Studios. All rights reserved.
+
