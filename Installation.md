@@ -40,21 +40,16 @@ Do not add credentials, API keys, or private configuration values to version con
 - **Application will not start:** Check the project-specific setup instructions and dependency versions.
 - **Page does not load:** Verify the local server or deployment address and check the browser console for errors.
 
-##Verification ✅ 
+## Verification ✅ 
 
 After completing the setup process:
 
--Confirm that the project dependencies have been installed successfully.
-
--Start the application using the documented launch procedure.
-
--Open the application in a supported browser.
-
--Verify that the application loads without unexpected errors.
-
--Check the browser console for relevant errors or warnings.
-
--Confirm that the expected project files and features are accessible
+- Confirm that the project dependencies have been installed successfully.
+- Start the application using the documented launch procedure.
+- Open the application in a supported browser.
+- Verify that the application loads without unexpected errors.
+- Check the browser console for relevant errors or warnings.
+- Confirm that the expected project files and features are accessible
 
 If the issue persists, consult the project documentation or submit a report through the repository's GitHub Issues section.
 
