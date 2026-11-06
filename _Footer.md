@@ -1,0 +1,1 @@
+© 2026 BeatWave Studios. All rights reserved.
